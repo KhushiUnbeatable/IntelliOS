@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.venv/
+node_modules/
+__pycache__/
+*.py[cod]
+
+models/sherpa-onnx-whisper-tiny.tar.bz2
+models/sherpa-onnx-whisper-tiny/tiny-decoder.onnx
